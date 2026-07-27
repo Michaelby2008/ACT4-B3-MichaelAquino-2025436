@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "apiOrigen": "https://jsonplaceholder.typicode.com/users",
+    "fechaConsulta": "2026-07-27T00:41:57.915Z",
+    "registrosObtenidos": 10
+  },
+  "data": [
+    {
+      "id": 1,
+      "nombreCompleto": "Leanne Graham",
+      "usuario": "Bret",
+      "correo": "Sincere@april.biz",
+      "empresa": "Romaguera-Crona",
+      "ciudad": "Gwenborough"
+    },
+    {
+      "id": 2,
+      "nombreCompleto": "Ervin Howell",
+      "usuario": "Antonette",
+      "correo": "Shanna@melissa.tv",
+      "empresa": "Deckow-Crist",
+      "ciudad": "Wisokyburgh"
+    },
+    {
+      "id": 3,
+      "nombreCompleto": "Clementine Bauch",
+      "usuario": "Samantha",
+      "correo": "Nathan@yesenia.net",
+      "empresa": "Romaguera-Jacobson",
+      "ciudad": "McKenziehaven"
+    },
+    {
+      "id": 4,
+      "nombreCompleto": "Patricia Lebsack",
+      "usuario": "Karianne",
+      "correo": "Julianne.OConner@kory.org",
+      "empresa": "Robel-Corkery",
+      "ciudad": "South Elvis"
+    },
+    {
+      "id": 5,
+      "nombreCompleto": "Chelsey Dietrich",
+      "usuario": "Kamren",
+      "correo": "Lucio_Hettinger@annie.ca",
+      "empresa": "Keebler LLC",
+      "ciudad": "Roscoeview"
+    },
+    {
+      "id": 6,
+      "nombreCompleto": "Mrs. Dennis Schulist",
+      "usuario": "Leopoldo_Corkery",
+      "correo": "Karley_Dach@jasper.info",
+      "empresa": "Considine-Lockman",
+      "ciudad": "South Christy"
+    },
+    {
+      "id": 7,
+      "nombreCompleto": "Kurtis Weissnat",
+      "usuario": "Elwyn.Skiles",
+      "correo": "Telly.Hoeger@billy.biz",
+      "empresa": "Johns Group",
+      "ciudad": "Howemouth"
+    },
+    {
+      "id": 8,
+      "nombreCompleto": "Nicholas Runolfsdottir V",
+      "usuario": "Maxime_Nienow",
+      "correo": "Sherwood@rosamond.me",
+      "empresa": "Abernathy Group",
+      "ciudad": "Aliyaview"
+    },
+    {
+      "id": 9,
+      "nombreCompleto": "Glenna Reichert",
+      "usuario": "Delphine",
+      "correo": "Chaim_McDermott@dana.io",
+      "empresa": "Yost and Sons",
+      "ciudad": "Bartholomebury"
+    },
+    {
+      "id": 10,
+      "nombreCompleto": "Clementina DuBuque",
+      "usuario": "Moriah.Stanton",
+      "correo": "Rey.Padberg@karina.biz",
+      "empresa": "Hoeger LLC",
+      "ciudad": "Lebsackbury"
+    }
+  ]
+}
